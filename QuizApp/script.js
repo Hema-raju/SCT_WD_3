@@ -5,6 +5,7 @@ let score = 0;
 let timer;
 let time = 10;
 
+
 // LOGIN
 function login(){
   let name = document.getElementById("userName").value;
