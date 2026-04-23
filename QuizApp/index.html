@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Quiz Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <h1>💻 CS Quiz Portal</h1>
+
+  <!-- LOGIN -->
+  <div id="login-screen" class="card">
+    <h2>Login</h2>
+    <input id="userName" placeholder="Enter Name">
+    <button onclick="login()">Start</button>
+  </div>
+
+  <!-- START -->
+  <div id="start-screen" class="card" style="display:none;">
+    <div class="rules">
+  <h3>📜 Rules</h3>
+  <ul>
+    <li>Each question has 10 seconds</li>
+    <li>Only one hint per question</li>
+    <li>Wrong answer reduces life</li>
+    <li>No negative marking</li>
+    <li>Leaderboard based on score</li>
+  </ul>
+</div>
+    <input id="topic" placeholder="Enter topic (e.g. HTML, OS)">
+<button onclick="generateAIQuiz()">Generate AI Quiz 🤖</button>
+    <h2>Select Difficulty</h2>
+    <button onclick="startQuiz('easy')">Easy</button>
+    <button onclick="startQuiz('medium')">Medium</button>
+    <button onclick="startQuiz('hard')">Hard</button>
+  </div>
+
+  <!-- QUIZ -->
+  <div id="quiz-screen" class="card" style="display:none;">
+    <div class="top">
+      <span id="timer">10</span>
+      <div class="bar"><div id="progress"></div></div>
+      <div id="game-stats">
+  ❤️ Lives: <span id="lives">3</span> |
+  🔥 Streak: <span id="streak">0</span>
+</div>
+    </div>
+<button onclick="useHint()">💡 Hint</button>
+    <h2 id="question"></h2>
+    <div id="options"></div>
+
+    <button onclick="nextQuestion()">Next</button>
+  </div>
+
+  <!-- RESULT -->
+  <div id="result-screen" class="card" style="display:none;">
+    <p id="analysis"></p>
+    <h2>Score</h2>
+    <h1 id="score"></h1>
+
+    <button onclick="saveScore()">Save</button>
+
+    <h3>Leaderboard</h3>
+    <ul id="board"></ul>
+  </div>
+
+</div>
+<button onclick="toggleTheme()">🌙 Toggle Theme</button>
+<script src="script.js"></script>
+</body>
+</html>

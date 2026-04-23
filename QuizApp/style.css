@@ -1,0 +1,79 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg,#141e30,#243b55);
+  color: white;
+  text-align: center;
+}
+
+.app {
+  width: 60%;
+  margin: auto;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  background: #27ae60;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2ecc71;
+}
+
+.option {
+  display: block;
+  padding: 10px;
+  margin: 8px;
+  background: #eee;
+  border-radius: 8px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bar {
+  width: 60%;
+  height: 8px;
+  background: #ddd;
+}
+
+#progress {
+  height: 8px;
+  width: 0%;
+  background: green;
+}
+
+#board li {
+  list-style: none;
+  background: #ecf0f1;
+  margin: 5px;
+  padding: 8px;
+  color: black;
+}.dark {
+  background: #111;
+  color: white;
+}
+.option:hover {
+  background: #dfe6e9;
+  transform: scale(1.05);
+}
+
+#game-stats {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
